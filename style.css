@@ -1,0 +1,48 @@
+/* Criando uma caixa estilizada */
+.caixa {
+    background-image: url('background.jpg');
+    background-size: cover;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 15px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+    width: 50%;
+    margin: 20px auto;
+    text-align: center;
+}
+
+/* Estilizando o botão */
+.botao {
+    background-color: #008CBA;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Mudança de cor ao passar o mouse no botão */
+.botao:hover {
+    background-color: #005f73;
+}
+
+/* Definindo a cor de fundo do título */
+#titulo-principal {
+    background-color: lightblue;
+    color: darkblue;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    text-transform: uppercase;
+}
+
+/* Estilizando o parágrafo */
+.texto {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+}
